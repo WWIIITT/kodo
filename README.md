@@ -23,20 +23,6 @@
   - OpenAI 相容 Responses API
   - Anthropic 相容 Messages API
 
-## 使用截圖
-
-CLI 說明資訊：
-
-![kodo help](assets/screenshots/kodo-help.png)
-
-啟動介面：
-
-![kodo start](assets/screenshots/kodo-start.png)
-
-REPL 內建命令與會話路徑：
-
-![kodo repl](assets/screenshots/kodo-repl.png)
-
 ## 安裝
 
 需要 Python 3.10+。
